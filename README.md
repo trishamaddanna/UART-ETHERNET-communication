@@ -94,7 +94,7 @@ A cross-platform desktop control dashboard designed in C++ utilizing Qt5 framewo
 
 ## 📂 Repository Layout & Project Artifacts
 
-Because the core RTL blocks contain sensitive aerospace IP, this repository catalogs all architectural verification layout diagrams, timing waveforms, embedded codebases, and script assets used to validate the system:
+This repository catalogs all architectural verification layout diagrams, timing waveforms, embedded codebases, and script assets used to validate the system:
 
 ### 💻 Hardware Design & Simulation Codebases
 *   `ABCU.vhd` — Top-level synthesizable structural block integrating the 32-channel TX and RX communication networks with the Ethernet and external LVDS interfaces.
